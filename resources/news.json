@@ -1,0 +1,30 @@
+[
+  {
+    "id": "welcome",
+    "title": "Welcome to Turbo Launcher",
+    "body": "A dedicated Forge 1.8.9 launcher for Turbo Client. Download the .dmg, open the app, and hit Play — no Electron, Node, or npm install required for players.",
+    "date": "2026-11-09",
+    "tag": "Featured"
+  },
+  {
+    "id": "install",
+    "title": "One-click game install",
+    "body": "Play installs Java 8 (x64), Minecraft 1.8.9, Forge 11.15.1.2318, and copies TurboClient into the launcher game folder under Application Support/TurboLauncher.",
+    "date": "2026-11-09",
+    "tag": "Guide"
+  },
+  {
+    "id": "offline",
+    "title": "Offline / Dev mode",
+    "body": "Reach the main menu without Microsoft API approval. Switch accounts from the top bar — offline profiles and Microsoft sessions when configured.",
+    "date": "2026-11-09",
+    "tag": "Tips"
+  },
+  {
+    "id": "auth",
+    "title": "Microsoft login scaffolding",
+    "body": "Device-code / PKCE auth is ready once you set your own Azure AD client ID and receive Mojang API approval. Do not reuse another launcher's client ID.",
+    "date": "2026-11-09",
+    "tag": "Accounts"
+  }
+]

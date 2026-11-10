@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-electron/
+out/
+.DS_Store
+*.log
+.env
+.env.local
+release/
+*.dmg
+build/icon.png
+build/icons/
+
+.tools/

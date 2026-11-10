@@ -1,0 +1,13 @@
+[
+  {
+    "version": "0.1.0",
+    "date": "2026-11-09",
+    "title": "Turbo Launcher first cut",
+    "highlights": [
+      "Standalone macOS app — Electron bundled; players never install Node or npm",
+      "Offline / Dev Play for Forge 1.8.9 testing",
+      "Isolated data under ~/Library/Application Support/TurboLauncher/",
+      "News, accounts, settings, logs, and Cosmetics / Performance teasers"
+    ]
+  }
+]
